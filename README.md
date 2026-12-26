@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/b2dc89c4-e098-48f6-bcd1-e80f09cb5d4c
+
 # Oracle APEX Sales Dashboard
 
 An interactive sales dashboard built with **Oracle APEX** on top of an Oracle Database table (`SALES_DATA`). A single city filter at the top of the page updates every chart and the total sales figure at once.
