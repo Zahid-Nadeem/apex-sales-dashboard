@@ -10,8 +10,6 @@ An interactive sales dashboard built with **Oracle APEX** on top of an Oracle Da
 
 ![Dashboard demo](screenshots/dashboard_demo.gif)
 
-*(A full screen recording, `Sales View - updated.mp4`, is available in the `screenshots` folder.)*
-
 ## Features
 
 - **Monthly Sales Trend**: line chart of `net_amount` by `order_date`, grouped by month.
