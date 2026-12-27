@@ -88,7 +88,6 @@ apex-sales-dashboard/
 ├── database/
 │   ├── sales_data_ddl.sql  # table definition
 │   └── sales_data.csv      # sample data
-└── screenshots/            # screenshots / demo recording
 ```
 
 ## Setup
